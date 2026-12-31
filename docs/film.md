@@ -5,6 +5,8 @@
 **05:58.300 · 1920 × 1080 · 30 fps · H.264 / AAC**
 Look for **v0.1.0 — Research Preview**. The release contains one complete film, with English on-screen text and no voice-over. Download `Heuristic-Olympics.mp4` and `SHA256SUMS` together. Run `sha256sum -c SHA256SUMS` in that directory to check the file.
 
+[![Opening sequence with a slow-motion front flip](media/front-flip.gif)](../controllers/freestyle_skiing.py#L43-L64)
+
 [![The skier opens the tuck at 4.64 seconds](media/release.jpg)](../controllers/freestyle_skiing.py#L43-L64)
 
 | Time | Scene | Inspect |
@@ -21,4 +23,4 @@ Look for **v0.1.0 — Research Preview**. The release contains one complete film
 
 All movement comes from local MuJoCo simulations. The film uses rendered replay states and matched reruns for close-ups. Cameras, lighting and explanatory graphics affect the image only. In the opening, part of the rotation plays at 0.60×. In the 19-event sequence, movement plays at original speed with a short hold for each mark. The replay buffer can extend beyond the judge’s finish time. The two resets during triathlon are part of the benchmark.
 
-The preview GIF and three stills are excerpts from this same film. The full MP4 stays outside Git history.
+The homepage cover uses the opening ski replay in slow motion. The [sprint comparison](sprint.md) was rendered separately from two development runs. The film shows the public sprint on seed 202. The full MP4 stays outside Git history.

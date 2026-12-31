@@ -1,16 +1,47 @@
-# Heuristic Olympics
+[![Heuristic Olympics · 仿真中的自由式滑雪前空翻，慢放](media/cover.webp)](film.md)
 
-**机器能否从经验中发现适合不同问题的专门算法？**
+# 一次摔倒，能让机器学会改写跑步程序吗？
 
-[英文主页与 19 项索引](../README.md#19-events) · [完整影片与章节](film.md) · [复现说明](reproduce.md)
+[英文主页](../README.md) · [完整影片](film.md) · [复跑](../README.md#quick-start) · [19 项索引](../README.md#19-events) · [实机问题](hardware.md)
 
-[![仿真中的自由式滑雪前空翻](media/front-flip.gif)](film.md)
+Heuristic Olympics 探索一个问题：机器能否从经验中发现适合不同任务的专门算法？在 OlympicBench 的 19 个仿真项目里，控制仿真机器人的知识写在可以阅读、修改和复跑的 Python 程序中。
 
-一台仿真的 Unitree G1 离开跳台，抱膝旋转。它得在落地前决定何时展开身体。早一点，可能转不够。晚一点，手可能先撞上雪面。这个决策需要知道什么？
+## 同一个起点，两种结果
 
-我们用 Heuristic Learning 描述这样一种学习过程。观察失败，提出假设，改写程序，再让仿真检验。人设定研究问题与约束，Coding Agent 参与设计和修改控制程序，搜索脚本与物理标定帮助选择参数。比赛时，冻结的 Python 程序独立输出关节动作。
+[![同一初态下，左侧 A436 摔倒，右侧 C321 继续向前跑](media/sprint.webp)](sprint.md)
 
-## 三个可检查的例子
+<sub>25 米短跑 · MuJoCo 仿真 · 开发初态 62055 · 同步半速回放</sub>
+
+左侧 [A436](../evidence/sprint/a436.py#L25-L41) 最远跑到 **6.843 米**，右膝触地。右侧 [C321](../controllers/sprint_100m.py#L25-L41) 用 **10.0045 秒**跑完全程。两边的初始姿态、跑道摩擦和发令时刻相同。
+
+原程序会逐步从起跑切换到途中跑，切换时机写死在代码里。摔倒后，Coding Agent 把切换起点和持续时间改成可搜索的参数，并重新设计了起跑阶段的筛选目标。下面截取了[过渡比例计算](../controllers/sprint_100m.py#L27)中有变化的部分。
+
+```diff
+- (self.n - 65) / 75.0
++ (self.n - RAMP[0]) / RAMP[1]
+```
+
+[数值搜索](../evidence/sprint/launch.py)试了 360 组候选。入选程序大约在枪响后 0.83 秒开始过渡，原来是 1.30 秒。起跑姿态参数也一起改了，无法把结果归功于这一行。更关键的是，62055 参与过调参。它能证明已知的失败被修复，那换个起点呢？
+
+## 跑得更快，也更容易跑完吗？
+
+[![32 组配对短跑记录。两版都完赛的 30 组中，新版每次都更快，另外两次出界和摔倒](media/sprint-times.png)](sprint.md#the-32-start-comparison)
+
+每列代表一个初态。深色点是 A436，蓝点是 C321，越低越快。红叉表示无有效成绩。两版都完成的 30 次中，C321 每次都更快，平均节省 **0.472 秒**。但 A436 完成了 **32/32**，C321 只完成 **30/32**，一次出界、一次摔倒。
+
+原始评测比较的是更早的父版和 C321，分别完成 31 次和 30 次。为了直接比较动图中的两个版本，我们在结果已知后，用相同的 32 个初态[补测了 A436](../evidence/sprint/a436-retest.json)。这组事后比较不能当作新的盲测。[完整记录与复跑步骤](sprint.md)
+
+这也是我们想研究的 Heuristic Learning。人设定问题与约束，Coding Agent 根据失败修改表示、规则或筛选目标，数值搜索和仿真检验候选。执行时，冻结的 Python 程序直接生成关节目标，无需在线语言模型。
+
+## 从仿真到实机
+
+Jiayi Weng 提出的实机运动控制挑战，把问题推进了一步。仿真能直接提供姿态和速度，真实机器人只能依赖带有噪声和时延的估计。换成这些输入后，提前切换步态的收益还在吗？
+
+**目前实机试验为 0 次。** 零样本迁移成功率、根据实机反馈需要修改几次策略，这两个数字都还未知。[从传感器到电机的控制边界与验证计划](hardware.md)
+
+## 三个不同的改法
+
+[![滑雪预测、游泳收指、铁三技能复用](media/three-skills.jpg)](experiments.md)
 
 **滑雪的展开时机。** 早期双周方案用位置、下降状态和离雪面高度判断何时展开。[第一条失败记录](../evidence/freestyle_skiing/flip1.jsonl)里，左手先触雪。后来的单周方案估计剩余腾空时间，再预测触地转角。[44 组可比较的观测](../evidence/freestyle_skiing/timing.jsonl)中，38 组实际转角比预测更大。经过标定和姿态调整，[最终程序](../controllers/freestyle_skiing.py#L43-L73)在 48 次开发复核中有 47 次有效。两版动作、初态和参数均有变化，无法单独归因于一个阈值。
 
@@ -24,12 +55,13 @@
 
 ```sh
 python verify.py
-python reproduce.py freestyle_skiing
+python reproduce.py sprint-pair
+python reproduce.py sprint-32
 python reproduce.py touch
 python reproduce.py all --five
 ```
 
-四条命令依次核对存档、复跑滑雪、复跑触壁对照、复跑全部 95 次公开初态试验。输出中的 `MATCH` 表示和记录一致，包含如实重现的失败。
+五条命令依次核对存档、复跑短跑对照、复跑三个版本各 32 个初态、复跑触壁对照、复跑全部 95 次公开初态试验。输出中的 `MATCH` 表示和记录一致，包含如实重现的失败。
 
 ## 如何理解结果
 

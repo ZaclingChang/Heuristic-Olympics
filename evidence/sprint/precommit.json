@@ -1,0 +1,16 @@
+{
+  "event": "sprint_100m",
+  "utc": "2026-12-30T19:19:56.046604+00:00",
+  "benchmark": "1f10033e32ef99e62a90f5f45a544833839161df",
+  "sensor_mode": "standard",
+  "dev": "62000-69999",
+  "public": [
+    0,
+    101,
+    202,
+    303,
+    404
+  ],
+  "heldout_sha256": "c7d6f1f5823d0b4fb9c26a779f117a4037a77196cceed53c3a7d61410d0d371d",
+  "test_policy": "Freeze one development-selected policy before revealing the 32 diagnostic seeds. Use paired starts for all available parents. No retuning. Local ball and backflip tests have no medals."
+}

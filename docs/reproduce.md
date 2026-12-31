@@ -8,7 +8,11 @@
 python verify.py
 ```
 
-This reads the [manifest](../events.json), checks the SHA-256 of every selected controller, replay and five-start report, and compares the chosen result with its film chapter and decoded replay. It also checks the ski calibration counts, the paired swimming action arrays and the two running batches. It does not start a simulation.
+This reads the [manifest](../events.json), checks the SHA-256 of every selected controller, replay and five-start report, and compares the chosen result with its film chapter and decoded replay. It also checks the sprint comparisons, ski calibration counts, paired swimming action arrays and both triathlon batches. It does not start a simulation.
+
+## Sprint comparisons
+
+Use [the sprint guide](sprint.md#run-the-comparisons) to repeat the failure and revision on seed 62055, compare three programs on 32 matched starts, or reconstruct the two candidates from their search records.
 
 ## Rerun a frozen program
 
