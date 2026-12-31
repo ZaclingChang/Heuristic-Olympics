@@ -6,3 +6,4 @@ authors:
   - name: "ZaclingChang"
 repository-code: "https://github.com/ZaclingChang/Heuristic-Olympics"
 abstract: "Executable humanoid controllers and evidence of program revision across 19 simulated OlympicBench events."
+license: Apache-2.0
