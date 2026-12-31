@@ -1,0 +1,180 @@
+{
+  "event_id": "shot_put",
+  "policy_name": "swing",
+  "attempts": [
+    {
+      "event_id": "shot_put",
+      "seed": 0,
+      "valid": true,
+      "raw_score": 5.978,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.5600000000000004,
+        "release_speed_mps": 7.607,
+        "max_ball_height_m": 1.921,
+        "impact_xy": [
+          6.710878879986308,
+          1.2592922796184165
+        ],
+        "mechanical_work_j": 427.68,
+        "cost_of_transport": 2.535,
+        "action_jitter_rms": 0.0974,
+        "max_rigid_penetration_mm": 43.31,
+        "integrity_warnings": [
+          "Elevated rigid contact penetration: 36.6 mm (> 35.0 mm) at t=1.686s"
+        ],
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.1259999999999875,
+      "sim_steps": 107,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "shot_put",
+      "seed": 101,
+      "valid": true,
+      "raw_score": 6.0534,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.5600000000000004,
+        "release_speed_mps": 7.634,
+        "max_ball_height_m": 2.109,
+        "impact_xy": [
+          6.692794454691281,
+          1.69222969244913
+        ],
+        "mechanical_work_j": 432.06,
+        "cost_of_transport": 2.561,
+        "action_jitter_rms": 0.096,
+        "max_rigid_penetration_mm": 40.7,
+        "integrity_warnings": [
+          "Elevated rigid contact penetration: 36.0 mm (> 35.0 mm) at t=1.752s"
+        ],
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.19199999999998,
+      "sim_steps": 110,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "shot_put",
+      "seed": 202,
+      "valid": true,
+      "raw_score": 5.9417,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.5600000000000004,
+        "release_speed_mps": 7.601,
+        "max_ball_height_m": 2.177,
+        "impact_xy": [
+          6.6962269670107935,
+          1.1347615434808758
+        ],
+        "mechanical_work_j": 437.11,
+        "cost_of_transport": 2.591,
+        "action_jitter_rms": 0.0956,
+        "max_rigid_penetration_mm": 42.04,
+        "integrity_warnings": [
+          "Elevated rigid contact penetration: 37.4 mm (> 35.0 mm) at t=1.774s"
+        ],
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.2139999999999778,
+      "sim_steps": 111,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "shot_put",
+      "seed": 303,
+      "valid": true,
+      "raw_score": 6.0898,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.5600000000000004,
+        "release_speed_mps": 7.673,
+        "max_ball_height_m": 2.02,
+        "impact_xy": [
+          6.728723682402159,
+          1.6986936911329447
+        ],
+        "mechanical_work_j": 421.96,
+        "cost_of_transport": 2.501,
+        "action_jitter_rms": 0.0965,
+        "max_rigid_penetration_mm": 39.69,
+        "integrity_warnings": [
+          "Elevated rigid contact penetration: 35.0 mm (> 35.0 mm) at t=1.722s"
+        ],
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.1619999999999835,
+      "sim_steps": 109,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "shot_put",
+      "seed": 404,
+      "valid": true,
+      "raw_score": 5.7895,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.5600000000000004,
+        "release_speed_mps": 7.513,
+        "max_ball_height_m": 1.806,
+        "impact_xy": [
+          6.4137116075822584,
+          1.7168993593306192
+        ],
+        "mechanical_work_j": 440.1,
+        "cost_of_transport": 2.609,
+        "action_jitter_rms": 0.0983,
+        "max_rigid_penetration_mm": 42.09,
+        "integrity_warnings": [
+          "Elevated rigid contact penetration: 35.7 mm (> 35.0 mm) at t=1.644s"
+        ],
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.083999999999992,
+      "sim_steps": 105,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    }
+  ],
+  "best_raw_score": 6.0898,
+  "normalized_score": 908.65,
+  "medal": "GOLD",
+  "valid_attempts": 5,
+  "total_attempts": 5,
+  "mean_raw_score": 5.9705,
+  "std_raw_score": 0.1046,
+  "mean_normalized_score": 905.73,
+  "std_normalized_score": 2.65,
+  "mean_cost_of_transport": 2.559,
+  "qualification_revision": "best-of-five-v1",
+  "diagnostic_only": false,
+  "passed": true,
+  "silver_attempts": 5,
+  "gold_attempts": 5,
+  "passes_mean": true,
+  "passes_repeated": true,
+  "passes_gold": true,
+  "passes_three_valid": true
+}

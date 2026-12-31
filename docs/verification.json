@@ -1,0 +1,395 @@
+{
+  "sha256": "0b9f45102464f4059b7c0664d45b3e4f930211f4a865dcf38fcee8a64a86575c",
+  "bytes": 604672684,
+  "video": "H.264 High, yuv420p, 1920x1080, 30 fps",
+  "frames": 10749,
+  "duration": 358.3,
+  "audio": "AAC stereo 48000 Hz",
+  "chapters": 29,
+  "checks": [
+    {
+      "title": "Where does this ability come from?",
+      "frames": 480,
+      "max_mean_rgb_error": 1.144,
+      "cuts_over_30": [
+        204,
+        300,
+        345,
+        368,
+        390,
+        409,
+        435
+      ],
+      "audio_rms_db": -18.74,
+      "decoded_region_checks": {
+        "frames": 204,
+        "boxes": [
+          [
+            420,
+            120,
+            1540,
+            945
+          ]
+        ],
+        "max_mean_abs_diff": [
+          1.2738715277777777
+        ]
+      }
+    },
+    {
+      "title": "Freestyle skiing | When to open up",
+      "frames": 690,
+      "max_mean_rgb_error": 1.081,
+      "cuts_over_30": [
+        480,
+        630
+      ],
+      "audio_rms_db": -18.02
+    },
+    {
+      "title": "Heuristic Learning | Testing a prediction",
+      "frames": 870,
+      "max_mean_rgb_error": 0.739,
+      "cuts_over_30": [
+        1590,
+        1755,
+        1890
+      ],
+      "audio_rms_db": -15.71
+    },
+    {
+      "title": "Swimming | Changing the stroke",
+      "frames": 870,
+      "max_mean_rgb_error": 0.813,
+      "cuts_over_30": [
+        2040,
+        2250,
+        2610
+      ],
+      "audio_rms_db": -15.83
+    },
+    {
+      "title": "Swimming | The last eight millimeters",
+      "frames": 720,
+      "max_mean_rgb_error": 0.696,
+      "cuts_over_30": [
+        2910
+      ],
+      "audio_rms_db": -17.7
+    },
+    {
+      "title": "Triathlon | Adapting the run",
+      "frames": 330,
+      "max_mean_rgb_error": 0.682,
+      "cuts_over_30": [
+        3630,
+        3810
+      ],
+      "audio_rms_db": -15.67
+    },
+    {
+      "title": "Triathlon | Composing skills",
+      "frames": 570,
+      "max_mean_rgb_error": 0.781,
+      "cuts_over_30": [
+        3960
+      ],
+      "audio_rms_db": -14.33
+    },
+    {
+      "title": "19 events in simulation",
+      "frames": 150,
+      "max_mean_rgb_error": 0.756,
+      "cuts_over_30": [
+        4530
+      ],
+      "audio_rms_db": -15.64
+    },
+    {
+      "title": "25 m sprint",
+      "frames": 367,
+      "max_mean_rgb_error": 0.957,
+      "cuts_over_30": [
+        4680
+      ],
+      "audio_rms_db": -14.06,
+      "min_motion_frame_change": 0.7975
+    },
+    {
+      "title": "22 m hurdles",
+      "frames": 467,
+      "max_mean_rgb_error": 0.97,
+      "cuts_over_30": [],
+      "audio_rms_db": -14.09,
+      "min_motion_frame_change": 0.7353
+    },
+    {
+      "title": "20 m race walk",
+      "frames": 419,
+      "max_mean_rgb_error": 1.004,
+      "cuts_over_30": [
+        5514
+      ],
+      "audio_rms_db": -14.18,
+      "min_motion_frame_change": 0.7826
+    },
+    {
+      "title": "Standing long jump",
+      "frames": 123,
+      "max_mean_rgb_error": 0.919,
+      "cuts_over_30": [
+        5933
+      ],
+      "audio_rms_db": -14.27,
+      "min_motion_frame_change": 0.3704
+    },
+    {
+      "title": "High jump",
+      "frames": 113,
+      "max_mean_rgb_error": 0.952,
+      "cuts_over_30": [
+        6056
+      ],
+      "audio_rms_db": -14.87,
+      "min_motion_frame_change": 0.5626
+    },
+    {
+      "title": "Pole vault",
+      "frames": 127,
+      "max_mean_rgb_error": 0.944,
+      "cuts_over_30": [],
+      "audio_rms_db": -14.84,
+      "min_motion_frame_change": 0.395
+    },
+    {
+      "title": "Shot put",
+      "frames": 114,
+      "max_mean_rgb_error": 0.925,
+      "cuts_over_30": [
+        6296,
+        6320
+      ],
+      "audio_rms_db": -13.87,
+      "min_motion_frame_change": 0.5131
+    },
+    {
+      "title": "Discus",
+      "frames": 149,
+      "max_mean_rgb_error": 0.975,
+      "cuts_over_30": [
+        6410
+      ],
+      "audio_rms_db": -14.64,
+      "min_motion_frame_change": 0.4487
+    },
+    {
+      "title": "Hammer throw",
+      "frames": 141,
+      "max_mean_rgb_error": 0.999,
+      "cuts_over_30": [
+        6559
+      ],
+      "audio_rms_db": -14.38,
+      "min_motion_frame_change": 0.7765
+    },
+    {
+      "title": "Javelin",
+      "frames": 139,
+      "max_mean_rgb_error": 0.898,
+      "cuts_over_30": [
+        6700
+      ],
+      "audio_rms_db": -14.63,
+      "min_motion_frame_change": 0.401
+    },
+    {
+      "title": "25 m freestyle",
+      "frames": 550,
+      "max_mean_rgb_error": 1.061,
+      "cuts_over_30": [
+        6839
+      ],
+      "audio_rms_db": -15.3,
+      "min_motion_frame_change": 1.7672
+    },
+    {
+      "title": "60 m cycling",
+      "frames": 239,
+      "max_mean_rgb_error": 0.951,
+      "cuts_over_30": [
+        7389
+      ],
+      "audio_rms_db": -13.92,
+      "min_motion_frame_change": 0.9645
+    },
+    {
+      "title": "Triathlon",
+      "frames": 608,
+      "max_mean_rgb_error": 1.005,
+      "cuts_over_30": [
+        7628,
+        7869,
+        8132
+      ],
+      "audio_rms_db": -15.13,
+      "min_motion_frame_change": 0.6778
+    },
+    {
+      "title": "Alpine skiing",
+      "frames": 296,
+      "max_mean_rgb_error": 0.958,
+      "cuts_over_30": [
+        8236
+      ],
+      "audio_rms_db": -13.69,
+      "min_motion_frame_change": 0.4019
+    },
+    {
+      "title": "Ski jumping",
+      "frames": 225,
+      "max_mean_rgb_error": 0.912,
+      "cuts_over_30": [
+        8532
+      ],
+      "audio_rms_db": -13.88,
+      "min_motion_frame_change": 0.5564
+    },
+    {
+      "title": "Freestyle big air",
+      "frames": 224,
+      "max_mean_rgb_error": 1.008,
+      "cuts_over_30": [
+        8757
+      ],
+      "audio_rms_db": -14.06,
+      "min_motion_frame_change": 0.4413,
+      "decoded_region_checks": {
+        "frames": 176,
+        "boxes": [
+          [
+            480,
+            94,
+            1440,
+            897
+          ]
+        ],
+        "max_mean_abs_diff": [
+          1.3427694187242798
+        ]
+      }
+    },
+    {
+      "title": "Curling",
+      "frames": 584,
+      "max_mean_rgb_error": 0.926,
+      "cuts_over_30": [
+        8981
+      ],
+      "audio_rms_db": -15.62,
+      "min_motion_frame_change": 0.1245,
+      "target_and_athlete_region_min_correlation": [
+        0.9827070236206055,
+        0.8289185762405396
+      ],
+      "decoded_region_checks": {
+        "frames": 536,
+        "boxes": [
+          [
+            410,
+            135,
+            1620,
+            915
+          ],
+          [
+            1170,
+            125,
+            1635,
+            346
+          ]
+        ],
+        "max_mean_abs_diff": [
+          1.0733506944444444,
+          1.547292952674897
+        ]
+      }
+    },
+    {
+      "title": "Golf drive",
+      "frames": 126,
+      "max_mean_rgb_error": 0.878,
+      "cuts_over_30": [
+        9565
+      ],
+      "audio_rms_db": -15.39,
+      "min_motion_frame_change": 0.3779
+    },
+    {
+      "title": "10 m air pistol",
+      "frames": 218,
+      "max_mean_rgb_error": 0.901,
+      "cuts_over_30": [],
+      "audio_rms_db": -21.82,
+      "min_motion_frame_change": 0.3118,
+      "target_and_athlete_region_min_correlation": [
+        0.9956696629524231,
+        0.823679506778717
+      ],
+      "decoded_region_checks": {
+        "frames": 170,
+        "boxes": [
+          [
+            410,
+            295,
+            860,
+            931
+          ],
+          [
+            1200,
+            191,
+            1530,
+            507
+          ]
+        ],
+        "max_mean_abs_diff": [
+          1.2897376543209877,
+          1.3913966049382716
+        ]
+      }
+    },
+    {
+      "title": "Can learning discover algorithms?",
+      "frames": 660,
+      "max_mean_rgb_error": 0.735,
+      "cuts_over_30": [
+        9909,
+        9984,
+        10134,
+        10209,
+        10359
+      ],
+      "audio_rms_db": -19.33
+    },
+    {
+      "title": "Heuristic Olympics",
+      "frames": 180,
+      "max_mean_rgb_error": 0.423,
+      "cuts_over_30": [
+        10569
+      ],
+      "audio_rms_db": -21.29
+    }
+  ],
+  "max_mean_rgb_error": 1.144,
+  "brightness_range": [
+    33.6974537037037,
+    238.7863888888889
+  ],
+  "decoded_audio_peak": 0.8352,
+  "audio_samples_per_channel": 17198400,
+  "min_audio_correlation_per_second": 0.9928737878799438,
+  "streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 13264 kb/s, 30 fps, 30 tbr, 30k tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 227 kb/s (default)"
+  ],
+  "ebu_r128": "Integrated loudness:\n    I:         -14.2 LUFS\n    Threshold: -24.3 LUFS\n\n  Loudness range:\n    LRA:         5.6 LU\n    Threshold: -34.3 LUFS\n    LRA low:   -18.0 LUFS\n    LRA high:  -12.5 LUFS\n\n  True peak:\n    Peak:       -1.6 dBFS"
+}

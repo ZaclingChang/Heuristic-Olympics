@@ -1,0 +1,36 @@
+{
+  "attempt": {
+    "event_id": "swimming",
+    "seed": 61807,
+    "valid": true,
+    "raw_score": 18.184,
+    "unit": "s",
+    "higher_is_better": false,
+    "fouls": [],
+    "metrics": {
+      "finish_time_s": 18.184,
+      "max_x_m": 25.062,
+      "avg_speed_mps": 1.375,
+      "max_abs_y_m": 0.367,
+      "min_body_z_m": 0.719,
+      "pool_current": [
+        -0.0868,
+        0.0127,
+        0.0
+      ],
+      "mechanical_work_j": 39174.28,
+      "cost_of_transport": 4.661,
+      "action_jitter_rms": 0.1053,
+      "max_rigid_penetration_mm": 3.53,
+      "sensor_mode": "standard"
+    },
+    "duration_s": 18.43600000000066,
+    "sim_steps": 922,
+    "integrity_ok": true,
+    "integrity_errors": [],
+    "partial_progress": 1.0
+  },
+  "actions_sha256": "e32c84faf7d89930f6034770ff2e47549e4aaf0dc617236521c75ded0d927065",
+  "policy": "93449cfba376771c8fdf76c7f0c89761d3234d38d6d640cabee410708fd40c64",
+  "data_sha256": "88dcfc4c6bbafe1b4cdd6db0d7f74ac5486b732813033bcd57bf7a908d3f8a95"
+}

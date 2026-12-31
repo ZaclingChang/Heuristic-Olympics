@@ -1,0 +1,170 @@
+{
+  "event_id": "hammer_throw",
+  "policy_name": "G1 wire swing",
+  "attempts": [
+    {
+      "event_id": "hammer_throw",
+      "seed": 0,
+      "valid": true,
+      "raw_score": 12.9141,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.9000000000000007,
+        "release_speed_mps": 11.792,
+        "peak_swing_speed_mps": 11.797,
+        "max_head_height_m": 4.128,
+        "impact_xy": [
+          13.755966806984617,
+          0.4732287412995575
+        ],
+        "mechanical_work_j": 716.63,
+        "cost_of_transport": 4.116,
+        "action_jitter_rms": 0.0816,
+        "max_rigid_penetration_mm": 21.15,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.0679999999998837,
+      "sim_steps": 154,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "hammer_throw",
+      "seed": 101,
+      "valid": true,
+      "raw_score": 13.0098,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.9000000000000007,
+        "release_speed_mps": 11.835,
+        "peak_swing_speed_mps": 11.839,
+        "max_head_height_m": 4.149,
+        "impact_xy": [
+          13.77466409338221,
+          1.5341177760610551
+        ],
+        "mechanical_work_j": 730.22,
+        "cost_of_transport": 4.194,
+        "action_jitter_rms": 0.0816,
+        "max_rigid_penetration_mm": 23.89,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.0754999999998835,
+      "sim_steps": 154,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "hammer_throw",
+      "seed": 202,
+      "valid": true,
+      "raw_score": 12.9777,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.9000000000000007,
+        "release_speed_mps": 11.895,
+        "peak_swing_speed_mps": 11.901,
+        "max_head_height_m": 4.266,
+        "impact_xy": [
+          13.755557469279037,
+          1.410424655591976
+        ],
+        "mechanical_work_j": 729.04,
+        "cost_of_transport": 4.188,
+        "action_jitter_rms": 0.0814,
+        "max_rigid_penetration_mm": 24.35,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.0984999999998806,
+      "sim_steps": 155,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "hammer_throw",
+      "seed": 303,
+      "valid": true,
+      "raw_score": 12.823,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.9000000000000007,
+        "release_speed_mps": 11.788,
+        "peak_swing_speed_mps": 11.796,
+        "max_head_height_m": 3.976,
+        "impact_xy": [
+          13.670812749439433,
+          0.24726282365855684
+        ],
+        "mechanical_work_j": 719.37,
+        "cost_of_transport": 4.132,
+        "action_jitter_rms": 0.0822,
+        "max_rigid_penetration_mm": 20.45,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.035499999999888,
+      "sim_steps": 152,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "hammer_throw",
+      "seed": 404,
+      "valid": true,
+      "raw_score": 12.9307,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 0.9000000000000007,
+        "release_speed_mps": 11.809,
+        "peak_swing_speed_mps": 11.815,
+        "max_head_height_m": 4.011,
+        "impact_xy": [
+          13.753741309428488,
+          -0.8622427046476272
+        ],
+        "mechanical_work_j": 723.96,
+        "cost_of_transport": 4.158,
+        "action_jitter_rms": 0.0819,
+        "max_rigid_penetration_mm": 17.3,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.0439999999998872,
+      "sim_steps": 153,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    }
+  ],
+  "best_raw_score": 13.0098,
+  "normalized_score": 897.36,
+  "medal": "GOLD",
+  "valid_attempts": 5,
+  "total_attempts": 5,
+  "mean_raw_score": 12.9311,
+  "std_raw_score": 0.0638,
+  "mean_normalized_score": 896.4,
+  "std_normalized_score": 0.79,
+  "mean_cost_of_transport": 4.158,
+  "qualification_revision": "best-of-five-v1",
+  "diagnostic_only": false,
+  "passed": true,
+  "silver_attempts": 5,
+  "gold_attempts": 5,
+  "passes_mean": true,
+  "passes_repeated": true,
+  "passes_gold": true,
+  "passes_three_valid": true
+}

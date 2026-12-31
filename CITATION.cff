@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using these controllers, experiments or replays."
+title: "Heuristic Olympics"
+type: software
+authors:
+  - name: "ZaclingChang"
+repository-code: "https://github.com/ZaclingChang/Heuristic-Olympics"
+abstract: "Executable humanoid controllers and evidence of program revision across 19 simulated OlympicBench events."

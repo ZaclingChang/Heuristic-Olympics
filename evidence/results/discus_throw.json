@@ -1,0 +1,175 @@
+{
+  "event_id": "discus_throw",
+  "policy_name": "Right-arm sweep",
+  "attempts": [
+    {
+      "event_id": "discus_throw",
+      "seed": 0,
+      "valid": true,
+      "raw_score": 15.2725,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.0400000000000007,
+        "release_speed_mps": 12.563,
+        "release_spin_rad_s": 21.034,
+        "release_angle_deg": 42.39,
+        "max_discus_height_m": 4.588,
+        "impact_xy": [
+          16.118294735565364,
+          -2.2349646762117437
+        ],
+        "mechanical_work_j": 961.34,
+        "cost_of_transport": 5.698,
+        "action_jitter_rms": 0.0814,
+        "max_rigid_penetration_mm": 14.63,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.3319999999998546,
+      "sim_steps": 167,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "discus_throw",
+      "seed": 101,
+      "valid": true,
+      "raw_score": 15.4199,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.0400000000000007,
+        "release_speed_mps": 12.556,
+        "release_spin_rad_s": 21.178,
+        "release_angle_deg": 42.36,
+        "max_discus_height_m": 4.55,
+        "impact_xy": [
+          16.36024955942934,
+          -1.3986978422383387
+        ],
+        "mechanical_work_j": 964.4,
+        "cost_of_transport": 5.717,
+        "action_jitter_rms": 0.0814,
+        "max_rigid_penetration_mm": 8.82,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.3219999999998557,
+      "sim_steps": 167,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "discus_throw",
+      "seed": 202,
+      "valid": true,
+      "raw_score": 15.15,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.0400000000000007,
+        "release_speed_mps": 12.57,
+        "release_spin_rad_s": 21.226,
+        "release_angle_deg": 42.49,
+        "max_discus_height_m": 4.68,
+        "impact_xy": [
+          15.734267912501132,
+          -3.6407867325097096
+        ],
+        "mechanical_work_j": 964.89,
+        "cost_of_transport": 5.719,
+        "action_jitter_rms": 0.0814,
+        "max_rigid_penetration_mm": 17.64,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.3399999999998538,
+      "sim_steps": 167,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "discus_throw",
+      "seed": 303,
+      "valid": true,
+      "raw_score": 15.4701,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.0400000000000007,
+        "release_speed_mps": 12.543,
+        "release_spin_rad_s": 20.969,
+        "release_angle_deg": 42.59,
+        "max_discus_height_m": 4.61,
+        "impact_xy": [
+          16.426933249368638,
+          -1.1918355186953113
+        ],
+        "mechanical_work_j": 951.74,
+        "cost_of_transport": 5.641,
+        "action_jitter_rms": 0.0814,
+        "max_rigid_penetration_mm": 12.32,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.3339999999998544,
+      "sim_steps": 167,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "discus_throw",
+      "seed": 404,
+      "valid": true,
+      "raw_score": 15.3563,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.0400000000000007,
+        "release_speed_mps": 12.52,
+        "release_spin_rad_s": 21.037,
+        "release_angle_deg": 42.51,
+        "max_discus_height_m": 4.633,
+        "impact_xy": [
+          15.955554507537883,
+          -3.598601328260534
+        ],
+        "mechanical_work_j": 949.48,
+        "cost_of_transport": 5.628,
+        "action_jitter_rms": 0.0814,
+        "max_rigid_penetration_mm": 10.82,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 3.3399999999998538,
+      "sim_steps": 167,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    }
+  ],
+  "best_raw_score": 15.4701,
+  "normalized_score": 907.84,
+  "medal": "GOLD",
+  "valid_attempts": 5,
+  "total_attempts": 5,
+  "mean_raw_score": 15.3338,
+  "std_raw_score": 0.1132,
+  "mean_normalized_score": 906.84,
+  "std_normalized_score": 0.85,
+  "mean_cost_of_transport": 5.681,
+  "qualification_revision": "best-of-five-v1",
+  "diagnostic_only": false,
+  "passed": true,
+  "silver_attempts": 5,
+  "gold_attempts": 5,
+  "passes_mean": true,
+  "passes_repeated": true,
+  "passes_gold": true,
+  "passes_three_valid": true
+}

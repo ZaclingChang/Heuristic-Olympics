@@ -1,0 +1,175 @@
+{
+  "event_id": "javelin_throw",
+  "policy_name": "Whip",
+  "attempts": [
+    {
+      "event_id": "javelin_throw",
+      "seed": 0,
+      "valid": true,
+      "raw_score": 7.103,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.400000000000001,
+        "release_speed_mps": 7.354,
+        "release_pitch_deg": 2.53,
+        "impact_pitch_deg": -8.9,
+        "max_javelin_height_m": 2.214,
+        "impact_xy": [
+          7.102328443772165,
+          0.14118406806880787
+        ],
+        "mechanical_work_j": 808.78,
+        "cost_of_transport": 4.794,
+        "action_jitter_rms": 0.0575,
+        "max_rigid_penetration_mm": 10.68,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.991999999999892,
+      "sim_steps": 150,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "javelin_throw",
+      "seed": 101,
+      "valid": true,
+      "raw_score": 7.1558,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.400000000000001,
+        "release_speed_mps": 7.354,
+        "release_pitch_deg": 2.36,
+        "impact_pitch_deg": -6.87,
+        "max_javelin_height_m": 2.216,
+        "impact_xy": [
+          7.15277107936204,
+          0.30519582284619734
+        ],
+        "mechanical_work_j": 802.56,
+        "cost_of_transport": 4.757,
+        "action_jitter_rms": 0.0575,
+        "max_rigid_penetration_mm": 10.27,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.9879999999998925,
+      "sim_steps": 150,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "javelin_throw",
+      "seed": 202,
+      "valid": true,
+      "raw_score": 6.9054,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.400000000000001,
+        "release_speed_mps": 7.382,
+        "release_pitch_deg": 2.36,
+        "impact_pitch_deg": -15.66,
+        "max_javelin_height_m": 2.184,
+        "impact_xy": [
+          6.898709037429846,
+          0.44768755428586227
+        ],
+        "mechanical_work_j": 804.97,
+        "cost_of_transport": 4.771,
+        "action_jitter_rms": 0.0577,
+        "max_rigid_penetration_mm": 5.97,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.9799999999998934,
+      "sim_steps": 149,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "javelin_throw",
+      "seed": 303,
+      "valid": true,
+      "raw_score": 7.1186,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.400000000000001,
+        "release_speed_mps": 7.369,
+        "release_pitch_deg": 2.51,
+        "impact_pitch_deg": -5.12,
+        "max_javelin_height_m": 2.217,
+        "impact_xy": [
+          7.118535598470712,
+          -0.021087624969717243
+        ],
+        "mechanical_work_j": 809.88,
+        "cost_of_transport": 4.801,
+        "action_jitter_rms": 0.0577,
+        "max_rigid_penetration_mm": 10.73,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.9799999999998934,
+      "sim_steps": 149,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    },
+    {
+      "event_id": "javelin_throw",
+      "seed": 404,
+      "valid": true,
+      "raw_score": 7.1307,
+      "unit": "m",
+      "higher_is_better": true,
+      "fouls": [],
+      "metrics": {
+        "release_time": 1.400000000000001,
+        "release_speed_mps": 7.401,
+        "release_pitch_deg": 2.42,
+        "impact_pitch_deg": -5.25,
+        "max_javelin_height_m": 2.227,
+        "impact_xy": [
+          7.110822604132445,
+          0.7748733299202103
+        ],
+        "mechanical_work_j": 807.23,
+        "cost_of_transport": 4.785,
+        "action_jitter_rms": 0.0575,
+        "max_rigid_penetration_mm": 11.98,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 2.9879999999998925,
+      "sim_steps": 150,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 0.0
+    }
+  ],
+  "best_raw_score": 7.1558,
+  "normalized_score": 916.21,
+  "medal": "GOLD",
+  "valid_attempts": 5,
+  "total_attempts": 5,
+  "mean_raw_score": 7.0827,
+  "std_raw_score": 0.0903,
+  "mean_normalized_score": 915.55,
+  "std_normalized_score": 0.83,
+  "mean_cost_of_transport": 4.782,
+  "qualification_revision": "best-of-five-v1",
+  "diagnostic_only": false,
+  "passed": true,
+  "silver_attempts": 5,
+  "gold_attempts": 5,
+  "passes_mean": true,
+  "passes_repeated": true,
+  "passes_gold": true,
+  "passes_three_valid": true
+}

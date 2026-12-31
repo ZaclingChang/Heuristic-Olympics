@@ -1,0 +1,4 @@
+olympicbench @ git+https://github.com/AgentExams/OlympicBench.git@1f10033e32ef99e62a90f5f45a544833839161df
+mujoco==4.1.0
+numpy==2.6.0
+scipy==1.18.1

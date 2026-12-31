@@ -1,0 +1,42 @@
+{
+  "attempt": {
+    "event_id": "swimming",
+    "seed": 61807,
+    "valid": false,
+    "raw_score": null,
+    "unit": "s",
+    "higher_is_better": false,
+    "fouls": [
+      {
+        "time": 45.00000000000903,
+        "code": "DNF",
+        "message": "Failed to reach 25.0m touch-pad within 45.0s (reached x=24.99m)"
+      }
+    ],
+    "metrics": {
+      "finish_time_s": null,
+      "max_x_m": 24.992,
+      "avg_speed_mps": 0.0,
+      "max_abs_y_m": 0.376,
+      "min_body_z_m": 0.559,
+      "pool_current": [
+        -0.0868,
+        0.0127,
+        0.0
+      ],
+      "mechanical_work_j": 46627.94,
+      "cost_of_transport": 5.582,
+      "action_jitter_rms": 0.0685,
+      "max_rigid_penetration_mm": 6.85,
+      "sensor_mode": "standard"
+    },
+    "duration_s": 45.00000000000903,
+    "sim_steps": 2250,
+    "integrity_ok": true,
+    "integrity_errors": [],
+    "partial_progress": 0.99
+  },
+  "actions_sha256": "10597db85202dc411719a36243955178c5e0954bd7c4f27b9732906bf65c43e1",
+  "policy": "2d7bca92154c996ace0a338fdacca0c785b6bc41cf87405e30d453e937a23dbf",
+  "data_sha256": "d88de09634d393cc259f0d87f0ffac02aeda04ffcf1968632752f200d8f02e3d"
+}

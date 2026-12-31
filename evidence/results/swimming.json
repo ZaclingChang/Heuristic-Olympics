@@ -1,0 +1,180 @@
+{
+  "event_id": "swimming",
+  "policy_name": "Tide",
+  "attempts": [
+    {
+      "event_id": "swimming",
+      "seed": 0,
+      "valid": true,
+      "raw_score": 17.02,
+      "unit": "s",
+      "higher_is_better": false,
+      "fouls": [],
+      "metrics": {
+        "finish_time_s": 17.02,
+        "max_x_m": 25.072,
+        "avg_speed_mps": 1.469,
+        "max_abs_y_m": 0.384,
+        "min_body_z_m": 0.791,
+        "pool_current": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mechanical_work_j": 37120.4,
+        "cost_of_transport": 4.401,
+        "action_jitter_rms": 0.1061,
+        "max_rigid_penetration_mm": 5.59,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 17.272000000001306,
+      "sim_steps": 864,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 1.0
+    },
+    {
+      "event_id": "swimming",
+      "seed": 101,
+      "valid": true,
+      "raw_score": 17.864,
+      "unit": "s",
+      "higher_is_better": false,
+      "fouls": [],
+      "metrics": {
+        "finish_time_s": 17.864,
+        "max_x_m": 25.059,
+        "avg_speed_mps": 1.399,
+        "max_abs_y_m": 0.343,
+        "min_body_z_m": 0.764,
+        "pool_current": [
+          -0.0784,
+          -0.0099,
+          0.0
+        ],
+        "mechanical_work_j": 38967.1,
+        "cost_of_transport": 4.632,
+        "action_jitter_rms": 0.1062,
+        "max_rigid_penetration_mm": 5.49,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 18.116000000000838,
+      "sim_steps": 906,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 1.0
+    },
+    {
+      "event_id": "swimming",
+      "seed": 202,
+      "valid": true,
+      "raw_score": 16.884,
+      "unit": "s",
+      "higher_is_better": false,
+      "fouls": [],
+      "metrics": {
+        "finish_time_s": 16.884,
+        "max_x_m": 25.064,
+        "avg_speed_mps": 1.481,
+        "max_abs_y_m": 0.35,
+        "min_body_z_m": 0.751,
+        "pool_current": [
+          0.0142,
+          0.0176,
+          0.0
+        ],
+        "mechanical_work_j": 36788.67,
+        "cost_of_transport": 4.367,
+        "action_jitter_rms": 0.106,
+        "max_rigid_penetration_mm": 6.04,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 17.13600000000138,
+      "sim_steps": 857,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 1.0
+    },
+    {
+      "event_id": "swimming",
+      "seed": 303,
+      "valid": true,
+      "raw_score": 16.446,
+      "unit": "s",
+      "higher_is_better": false,
+      "fouls": [],
+      "metrics": {
+        "finish_time_s": 16.446,
+        "max_x_m": 25.069,
+        "avg_speed_mps": 1.52,
+        "max_abs_y_m": 0.349,
+        "min_body_z_m": 0.797,
+        "pool_current": [
+          0.0521,
+          -0.029,
+          0.0
+        ],
+        "mechanical_work_j": 35958.26,
+        "cost_of_transport": 4.261,
+        "action_jitter_rms": 0.1064,
+        "max_rigid_penetration_mm": 3.03,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 16.698000000001624,
+      "sim_steps": 835,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 1.0
+    },
+    {
+      "event_id": "swimming",
+      "seed": 404,
+      "valid": true,
+      "raw_score": 16.544,
+      "unit": "s",
+      "higher_is_better": false,
+      "fouls": [],
+      "metrics": {
+        "finish_time_s": 16.544,
+        "max_x_m": 25.067,
+        "avg_speed_mps": 1.511,
+        "max_abs_y_m": 0.257,
+        "min_body_z_m": 0.753,
+        "pool_current": [
+          0.0265,
+          0.0054,
+          0.0
+        ],
+        "mechanical_work_j": 36575.04,
+        "cost_of_transport": 4.336,
+        "action_jitter_rms": 0.1069,
+        "max_rigid_penetration_mm": 6.51,
+        "sensor_mode": "standard"
+      },
+      "duration_s": 16.79600000000157,
+      "sim_steps": 840,
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "partial_progress": 1.0
+    }
+  ],
+  "best_raw_score": 16.446,
+  "normalized_score": 899.76,
+  "medal": "GOLD",
+  "valid_attempts": 5,
+  "total_attempts": 5,
+  "mean_raw_score": 16.9516,
+  "std_raw_score": 0.5027,
+  "mean_normalized_score": 876.27,
+  "std_normalized_score": 26.65,
+  "mean_cost_of_transport": 4.399,
+  "qualification_revision": "best-of-five-v1",
+  "diagnostic_only": false,
+  "passed": true,
+  "silver_attempts": 5,
+  "gold_attempts": 4,
+  "passes_mean": true,
+  "passes_repeated": true,
+  "passes_gold": true,
+  "passes_three_valid": true
+}
